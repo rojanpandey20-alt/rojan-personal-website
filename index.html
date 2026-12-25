@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio website of Rojan Pandey.">
+  <title>Rojan Pandey | Personal Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home">RP<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav id="navMenu">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a class="nav-contact" href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">मेरो व्यक्तिगत वेबसाइटमा स्वागत छ · WELCOME TO MY PERSONAL WEBSITE</p>
+        <h1>नमस्कार, म <span>Rojan Pandey</span> हुँ · Hi, I'm Rojan Pandey</h1>
+        <h2>विद्यार्थी तथा वेब सिर्जना सिक्दै · Student &amp; Future Web Creator</h2>
+        <p class="intro">मेरो व्यक्तिगत वेबसाइटमा स्वागत छ। यहाँ मेरो परिचय, मैले सिकिरहेका कुरा र मेरा परियोजनाहरू साझा गर्छु। Welcome to my personal website, where I share about myself, what I am learning, and the projects I create.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#about">मेरो बारेमा · About Me</a>
+          <a class="button secondary" href="#contact">Contact</a>
+        </div>
+      </div>
+      <div class="photo-wrap">
+        <div class="photo-backdrop"></div>
+        <img src="profile.jpg" alt="Portrait of Rojan Pandey" class="profile-photo">
+        <span class="photo-tag">ROJAN PANDEY</span>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">मलाई चिनौँ · GET TO KNOW ME</p>
+        <h2>मेरो <span>बारेमा</span> · About Me</h2>
+      </div>
+      <p class="section-text">मेरो नाम रोजन पाण्डे हो। यो वेबसाइट मेरो व्यक्तिगत अनलाइन परिचय हो। मलाई नयाँ कुरा सिक्न र प्रविधि बुझ्न मन पर्छ। अहिले म वेबसाइट कसरी डिजाइन र निर्माण गर्ने भनेर सिक्दै छु। My name is Rojan Pandey. This is my personal space on the internet, where I share what I am learning.</p>
+    </section>
+
+    <section class="section soft-section" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">मैले सिक्दै गरेका सीप · WHAT I'M LEARNING</p>
+        <h2>मेरा <span>सीपहरू</span> · My Skills</h2>
+      </div>
+      <div class="skill-grid">
+        <article class="info-card"><div class="card-icon">⌘</div><h3>HTML</h3><p>वेब पेजको संरचना बनाउन सिक्दै। · Learning web page structure.</p></article>
+        <article class="info-card"><div class="card-icon">✦</div><h3>CSS</h3><p>वेबसाइटलाई आकर्षक बनाउन सिक्दै। · Learning website styling.</p></article>
+        <article class="info-card"><div class="card-icon">⌁</div><h3>JavaScript</h3><p>वेबसाइटमा अन्तरक्रियात्मक सुविधा थप्न सिक्दै। · Learning interactivity.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow">मेरा कामहरू · MY WORK</p>
+        <h2>मेरा <span>परियोजनाहरू</span> · My Projects</h2>
+      </div>
+      <div class="project-card">
+        <div class="project-number">01</div>
+        <div><h3>My Personal Website</h3><p>यो मेरो पहिलो व्यक्तिगत वेबसाइट परियोजना हो। नयाँ कुरा सिक्दै र बनाउँदै जाँदा थप परियोजनाहरू यहाँ राख्नेछु। This is my first personal website project. More will be added as I learn.</p></div>
+        <span class="project-status">पहिलो परियोजना · First project</span>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-heading">
+        <p class="eyebrow">सम्पर्क गरौँ · LET'S CONNECT</p>
+        <h2><span>सम्पर्क</span> गर्नुहोस् · Contact Me</h2>
+      </div>
+      <p class="section-text">मसँग सम्पर्क गर्न चाहनुहुन्छ? यहाँ आफ्नो इमेल वा सामाजिक सञ्जालको लिंक राख्न सकिन्छ। Want to get in touch? Find my email or social links here.</p>
+      <a class="button primary" href="mailto:your-email@example.com">इमेल पठाउनुहोस् · Email Me</a>
+      <p class="edit-note">आफ्नो वास्तविक इमेल राख्न index.html मा mailto ठेगाना परिवर्तन गर्नुहोस्।</p>
+    </section>
+  </main>
+
+  <footer><p>© <span id="year"></span> Rojan Pandey. मायापूर्वक बनाइएको · Made with care.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
